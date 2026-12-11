@@ -4,7 +4,6 @@ import { useState, type ReactNode } from "react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import {
-  Activity,
   Bell,
   CalendarClock,
   Database,
@@ -22,6 +21,7 @@ import {
 } from "lucide-react";
 import { getNavItemsForRole, ROLE_LABELS, type NavItem } from "@/lib/auth/rbac";
 import type { Profile } from "@/types/database";
+import { MediCoreLogo } from "@/components/brand/MediCoreLogo";
 import { signOutAction } from "@/app/login/actions";
 import { MiniCalendar } from "./MiniCalendar";
 
@@ -82,9 +82,7 @@ export function ClinicalShell({
     <div className="flex h-full flex-col justify-between bg-surface-card p-4">
       <div className="space-y-6">
         <Link href="/dashboard" className="flex items-center gap-2.5 px-2 pt-1">
-          <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-mint text-white">
-            <Activity className="h-5 w-5" />
-          </div>
+          <MediCoreLogo className="h-9 w-9 shrink-0" />
           <div>
             <p className="text-sm font-semibold leading-tight text-ink-primary">
               MediCore

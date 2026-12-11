@@ -2,7 +2,8 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { Activity, Clock, Volume2, VolumeX } from "lucide-react";
+import { Clock, Volume2, VolumeX } from "lucide-react";
+import { MediCoreLogo } from "@/components/brand/MediCoreLogo";
 import { createClient, isSupabaseConfigured } from "@/lib/supabase/client";
 import { getTodayWibDateString } from "@/lib/format";
 import type { AppointmentStatus } from "@/types/database";
@@ -134,9 +135,7 @@ export function QueueDisplayBoard({
       {/* Top Banner */}
       <header className="flex flex-col gap-4 rounded-2xl border border-border-hairline bg-surface-card p-6 sm:flex-row sm:items-center sm:justify-between">
         <div className="flex items-center gap-3.5">
-          <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-brand-mint text-white">
-            <Activity className="h-6 w-6" />
-          </div>
+          <MediCoreLogo className="h-12 w-12 shrink-0" />
           <div>
             <h1 className="text-2xl font-bold text-ink-primary">
               Papan Antrean Klinik MediCore

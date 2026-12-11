@@ -2,7 +2,8 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { Activity, AlertCircle, Lock, Mail, Monitor } from "lucide-react";
+import { AlertCircle, Lock, Mail, Monitor } from "lucide-react";
+import { MediCoreLogo } from "@/components/brand/MediCoreLogo";
 import { Button } from "@/components/ui/button";
 
 interface LoginFormProps {
@@ -52,9 +53,7 @@ export function LoginForm({ redirectTo, urlError }: LoginFormProps) {
     <div className="w-full max-w-md space-y-5">
       <div className="rounded-2xl border border-border-hairline bg-surface-card p-8 shadow-xs space-y-6">
         <div className="flex items-center gap-3">
-          <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-mint text-white">
-            <Activity className="h-6 w-6" />
-          </div>
+          <MediCoreLogo className="h-11 w-11 shrink-0" />
           <div>
             <h1 className="text-xl font-semibold text-ink-primary">
               MediCore EMR

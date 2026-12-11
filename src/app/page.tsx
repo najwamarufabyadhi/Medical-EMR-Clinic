@@ -1,6 +1,5 @@
 import Link from "next/link";
 import {
-  Activity,
   ArrowRight,
   CheckCircle2,
   Database,
@@ -8,6 +7,7 @@ import {
   Monitor,
   ShieldCheck,
 } from "lucide-react";
+import { MediCoreLogo } from "@/components/brand/MediCoreLogo";
 import { isSupabaseServerConfigured } from "@/lib/supabase/server";
 
 export default function HomePage() {
@@ -19,9 +19,7 @@ export default function HomePage() {
         {/* Header Card */}
         <header className="flex flex-col gap-4 rounded-2xl border border-border-hairline bg-surface-card p-6 md:flex-row md:items-center md:justify-between">
           <div className="flex items-center gap-3.5">
-            <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-mint text-white">
-              <Activity className="h-6 w-6" />
-            </div>
+            <MediCoreLogo className="h-11 w-11 shrink-0" />
             <div>
               <h1 className="text-xl font-semibold text-ink-primary">
                 MediCore EMR &amp; Clinic Management System
@@ -93,10 +91,10 @@ export default function HomePage() {
               Skema &amp; Granular RLS
             </div>
             <p className="text-2xl font-bold tabular-nums text-ink-primary">
-              13 Tabel + 5 RPC
+              14 Tabel + 5 RPC
             </p>
             <p className="text-xs text-ink-secondary">
-              Mencakup RBAC 4 peran, EMR immutable + addendum, anti double-booking, dan potong stok atomik.
+              Mencakup RBAC 4 peran, EMR immutable + addendum, audit trail, anti double-booking, dan potong stok atomik.
             </p>
           </div>
 
@@ -106,7 +104,7 @@ export default function HomePage() {
               Referensi Klinis
             </div>
             <p className="text-2xl font-bold tabular-nums text-ink-primary">
-              32 Kode ICD-10
+              72 Kode ICD-10
             </p>
             <p className="text-xs text-ink-secondary">
               Dataset JSON lokal siap pakai beserta <span className="font-mono">seed.sql</span> untuk 4 akun demo.
